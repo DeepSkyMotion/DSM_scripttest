@@ -38,5 +38,12 @@ src/scripts/DSMTest/FlatStrengthCalibration_v6/</remove>
             <p>Removes the development versions of FlatStrengthCalibration from this PixInsight installation.</p>
          </description>
       </package>
+      <package fileName="SyntheticLight_v7.zip" sha1="3590900f81fa43c217a09bd5d0583732691cf212" type="script" releaseDate="20261203">
+         <title>Synthetic Light v7</title>
+         <description>
+            <p>Synthetic luminance from R, G, B, plus a narrowband mode that splits dual-band OSC data into Ha and an SNR-weighted OIII.</p>
+            <p>Menu: Script &gt; DSM Test &gt; Synthetic Light v7.</p>
+         </description>
+      </package>
    </platform>
 </xri>
